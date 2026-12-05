@@ -76,6 +76,9 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .btn-amber { background: var(--amber); color: var(--olive); }
 .btn-amber:hover { background: #e8ac3f; }
+/* olive-band links would otherwise paint .btn-amber text amber-on-amber (specificity 0,2,1 > 0,1,0) */
+.band.olive a.btn-amber { color: var(--olive); }
+.band.olive a.btn-amber:hover { color: var(--olive); }
 .btn-ghost { border: 1px solid rgba(247,241,229,0.55); color: var(--cream); }
 .btn-ghost:hover { border-color: var(--amber); color: var(--amber); }
 
