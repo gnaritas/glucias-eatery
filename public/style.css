@@ -1,0 +1,184 @@
+/* Glucias Eatery — Mineola NY. Hand-rolled, no framework, no third-party JS.
+   Palette borrowed from the shop's own brand swatches: olive green, tan, amber, persimmon. */
+:root {
+  --olive: #142a1d;
+  --olive-2: #1e3b2a;
+  --tan: #e8dcc8;
+  --cream: #f7f1e5;
+  --amber: #d99a2b;
+  --persimmon: #c65f3a;
+  --ink: #23281f;
+  --line: #d8cdb8;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.6;
+  font-size: 17px;
+}
+.serif { font-family: Georgia, "Times New Roman", serif; }
+a { color: var(--olive-2); }
+img { max-width: 100%; height: auto; display: block; }
+
+/* nav */
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--olive);
+  color: var(--cream);
+  display: flex; align-items: center; gap: 18px;
+  padding: 12px 20px;
+  flex-wrap: wrap;
+}
+.nav .brand {
+  font-family: Georgia, serif;
+  font-size: 1.25rem; letter-spacing: 0.02em;
+  color: var(--cream); text-decoration: none;
+  margin-right: auto;
+}
+.nav .brand sup { font-size: 0.6em; color: var(--amber); }
+.nav a { color: var(--cream); text-decoration: none; font-size: 0.92rem; padding: 4px 2px; }
+.nav a:hover { color: var(--amber); }
+.nav .cta {
+  background: var(--amber); color: var(--olive);
+  padding: 7px 14px; border-radius: 999px; font-weight: 700;
+}
+.nav .cta:hover { background: var(--persimmon); color: #fff; }
+
+/* hero */
+.hero {
+  background: linear-gradient(160deg, var(--olive) 0%, var(--olive-2) 62%, #274a34 100%);
+  color: var(--cream);
+  padding: 64px 20px 56px;
+  text-align: center;
+}
+.hero .kicker {
+  text-transform: uppercase; letter-spacing: 0.22em;
+  font-size: 0.78rem; color: var(--amber); margin-bottom: 14px;
+}
+.hero h1 {
+  font-family: Georgia, serif; font-weight: 400;
+  font-size: clamp(2.1rem, 5.5vw, 3.4rem);
+  line-height: 1.12; max-width: 18ch; margin: 0 auto 18px;
+}
+.hero p.lede { max-width: 56ch; margin: 0 auto 26px; color: #e9e2d2; }
+.hero .gf-badge {
+  display: inline-block; border: 1px solid var(--amber);
+  color: var(--amber); border-radius: 999px;
+  padding: 6px 16px; font-size: 0.85rem; letter-spacing: 0.08em;
+  margin-bottom: 22px;
+}
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 700;
+  padding: 12px 22px; border-radius: 999px; margin: 6px 8px 0 0;
+}
+.btn-amber { background: var(--amber); color: var(--olive); }
+.btn-amber:hover { background: #e8ac3f; }
+.btn-ghost { border: 1px solid rgba(247,241,229,0.55); color: var(--cream); }
+.btn-ghost:hover { border-color: var(--amber); color: var(--amber); }
+
+/* layout */
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+section.band { padding: 54px 0; }
+.band.tan { background: var(--tan); }
+.band.olive { background: var(--olive); color: var(--cream); }
+.band.olive a { color: var(--amber); }
+h2.sec {
+  font-family: Georgia, serif; font-weight: 400;
+  font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+  margin-bottom: 8px; line-height: 1.15;
+}
+.sec-sub { color: #6b6353; margin-bottom: 26px; max-width: 62ch; }
+.band.olive .sec-sub { color: #cfc7b2; }
+
+/* cards */
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card {
+  background: #fffdf7; border: 1px solid var(--line);
+  border-radius: 14px; padding: 22px;
+}
+.band.tan .card { background: #f3ecdd; }
+.card h3 { font-family: Georgia, serif; font-weight: 400; font-size: 1.2rem; margin-bottom: 8px; }
+.card .price { color: var(--persimmon); font-weight: 700; }
+.card p { font-size: 0.95rem; color: #4c4638; }
+.tag {
+  display: inline-block; font-size: 0.72rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--olive-2);
+  border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px;
+  margin-bottom: 10px; background: #fff;
+}
+
+/* menu list */
+.menu-list { list-style: none; }
+.menu-list li {
+  padding: 14px 0; border-bottom: 1px dashed var(--line);
+  display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap;
+}
+.menu-list .dish { font-weight: 700; }
+.menu-list .desc { color: #5c5546; font-size: 0.95rem; flex-basis: 100%; }
+.menu-list .p { margin-left: auto; color: var(--persimmon); font-weight: 700; white-space: nowrap; }
+
+/* steps */
+.steps { counter-reset: step; }
+.steps .step {
+  display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px dashed var(--line);
+}
+.steps .step::before {
+  counter-increment: step; content: counter(step);
+  flex: 0 0 auto; width: 34px; height: 34px; border-radius: 50%;
+  background: var(--olive); color: var(--amber);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-family: Georgia, serif;
+}
+.steps h3 { font-family: Georgia, serif; font-weight: 400; }
+.steps p { font-size: 0.95rem; color: #5c5546; }
+
+/* facts table */
+table.facts { border-collapse: collapse; width: 100%; }
+table.facts td, table.facts th {
+  text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+table.facts th { width: 34%; color: var(--olive-2); font-weight: 700; }
+
+/* map */
+.map-frame { border: 0; width: 100%; height: 340px; border-radius: 14px; filter: saturate(0.9); }
+
+/* form */
+form.contact { max-width: 560px; }
+form.contact label { display: block; font-weight: 700; margin: 14px 0 4px; font-size: 0.9rem; }
+form.contact input, form.contact textarea {
+  width: 100%; padding: 11px 12px; border: 1px solid var(--line);
+  border-radius: 10px; background: #fffdf7; font: inherit;
+}
+form.contact textarea { min-height: 130px; resize: vertical; }
+form.contact button {
+  margin-top: 18px; background: var(--olive); color: var(--cream);
+  border: 0; padding: 12px 26px; border-radius: 999px; font-weight: 700; font-size: 1rem;
+  cursor: pointer;
+}
+form.contact button:hover { background: var(--olive-2); }
+
+/* footer */
+.footline {
+  background: var(--olive); color: #d9d2bf;
+  padding: 40px 20px 30px; font-size: 0.92rem;
+}
+.footline .wrap { display: grid; gap: 26px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.footline h4 { color: var(--cream); font-family: Georgia, serif; font-weight: 400; margin-bottom: 8px; font-size: 1.05rem; }
+.footline a { color: var(--amber); text-decoration: none; }
+.footline a:hover { text-decoration: underline; }
+.footline .fine { margin-top: 26px; font-size: 0.78rem; color: #9a937f; }
+
+@media (max-width: 640px) {
+  .nav { gap: 10px; }
+  .nav a { font-size: 0.85rem; }
+  .hero { padding: 46px 16px 40px; }
+  section.band { padding: 40px 0; }
+}
+
+/* accessibility skip link */
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 8px; top: 8px; background: var(--amber); color: var(--olive); padding: 8px 14px; z-index: 99; border-radius: 8px; }

@@ -1,0 +1,8 @@
+{
+  "name": "glucias-eatery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Glucias Eatery — Mineola NY site",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}

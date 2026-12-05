@@ -1,0 +1,54 @@
+{
+ "slug": "glucias-eatery",
+ "biz": "Glucias Eatery",
+ "detail_name": "Glucias",
+ "matched_name": "Glucias",
+ "matched_addr": "91 Mineola Blvd, Mineola, NY 11501",
+ "fid": "0x89c27d388817fcfd:0x4028b972688f2a1e",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-05T15:11:49-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsikcSJd_-v7gJMjwrreeVmPs8xytWHTIbrLTxyWfyv6dNbRq9Ej-QBUo0lvrBXjQ8Wn64GQQ3xYzX9k0Uet5B0-U5XUUcO7nrnoliF_YKU1KghPEyTifI9yOJvwuIe4-LEMDCnqGRJYjp=w900-h675-p-k-no",
+   "bytes": 106731,
+   "w": 900,
+   "h": 675,
+   "sha256": "d546c0c5fed20ac5"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxAOkb9eZZ64ae58sQ9jgRTWrs0ZWYN1tAYcreLGArrPl3u8LQbt3LOK4ZJgQsDPDOtgv9UbKHRjFziKvje5RXmKenRteGDH382dxxiYznIjDTmTZyPX4DmNIwiScM_2wMP2WwI3bIvA8=w900-h675-p-k-no",
+   "bytes": 101767,
+   "w": 900,
+   "h": 675,
+   "sha256": "53f29c26aaedf9ae"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgkUS8URvxO2jlkrs7TKZ4gHohyz2x8pMHpvgo9sQJcdUSh_MwSOi_-bgYngauJubyvyxVuumUBdBY8a437omrVcDcHd25GDJHmHHH3My4Xh4Bdr6WSdLbtxg_ugZcE61rYv8jEP-5cf1S=w900-h675-p-k-no",
+   "bytes": 72456,
+   "w": 900,
+   "h": 675,
+   "sha256": "b478a2ef61904aeb"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfldNt1OlXPs41YjYtCnR19yYhQyZOFTb46VeEKXsVpE6mde3hEdTMigk5Kg70vDI5A6rs17T4RacrHIaS4WWwA_2stSANwkueeZgYSG5TVvhUVPLHG08JPGXn0_os69JRPmggsui_qJyE6=w900-h675-p-k-no",
+   "bytes": 101590,
+   "w": 900,
+   "h": 675,
+   "sha256": "9c54e6f7c62a7a65"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1vIsMY1ApZD_3YmJpvp2Hh-IPiwsaVJ96IJYTY7EkU_Yub5cuif_Dfz1pc-J7mvmV5ZzGSEdOea0JGJrpP1YFxzHblXZLle54bmkHiXFMc4xhaerqvnhpHoIDPEZh8uL4Mk27xztU6VQI=w900-h675-p-k-no",
+   "bytes": 144170,
+   "w": 900,
+   "h": 675,
+   "sha256": "636a618e58acc56d"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
